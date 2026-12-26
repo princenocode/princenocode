@@ -7,8 +7,9 @@ I design and ship AI agents, automation systems and production-ready software fo
 ## 🚀 What I'm building
 
 - **Keeplas**: a private life vault for what matters, and the people who may need it. On iOS and Android.
-- **StayUpAI**: turns AI news, research and releases into insights you can use.
-- **Feedlas**: helps investors think through the consequences of a move before they make it.
+- **Spendlas**: an expense tracker for cash and mobile money. Log what you spend by voice, receipt photo or statement import.
+- **Picklas**: turns a spoken or typed sentence into a shared shopping list, and reminds you when you get to the shop.
+- **Private client projects**: products for clients in private equity and healthcare.
 
 ## 🧩 What I can help with
 

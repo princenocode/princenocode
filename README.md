@@ -41,14 +41,13 @@ I design and ship AI agents, automation systems and production-ready software fo
 ![TanStack](https://img.shields.io/badge/TanStack-FF4154?style=for-the-badge&logo=tanstack&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![Convex](https://img.shields.io/badge/Convex-EE342F?style=for-the-badge&logo=convex&logoColor=white)
-![Xano](https://img.shields.io/badge/Xano-1F4FFF?style=for-the-badge)
 
 ## ⚡ Low-code
 
 ![WeWeb](https://img.shields.io/badge/WeWeb-1E40AF?style=for-the-badge)
-![FlutterFlow](https://img.shields.io/badge/FlutterFlow-4B39EF?style=for-the-badge)
+![Xano](https://img.shields.io/badge/Xano-1F4FFF?style=for-the-badge)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
 ## 📫 Let's talk
 
